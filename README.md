@@ -22,7 +22,7 @@ In `main.c`, the input arrays X1, X2, Y1, and Y2 are filled with random values r
 
 ## Video
 
-[Link to video]
+https://drive.google.com/file/d/1UWDgI3238ZVk-_wXiJPfOoskNqSAsivU/view?usp=sharing
 
 ## Execution Time
 
