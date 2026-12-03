@@ -9,9 +9,7 @@
 
 This project calculates the Euclidean distance between two points using single-precision floating-point values. The formula is:
 
-\[
-Z[i] = \sqrt{(X2[i]-X1[i])^2 + (Y2[i]-Y1[i])^2}
-\]
+$$Z[i] = \sqrt{(X2[i]-X1[i])^2 + (Y2[i]-Y1[i])^2}$$
 
 The project has two implementations that perform the same calculation:
 
